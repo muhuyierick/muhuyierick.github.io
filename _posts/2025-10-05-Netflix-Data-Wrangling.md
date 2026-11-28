@@ -8,7 +8,7 @@ author: "Muhuyi Erick"
 
 ## Introduction
 
-In this post, I explain a Kaggle-based assignment I completed as part of the Data and AI coursework. The post walks through each step I followed in plain English: where I got the data, how I inspected and prepared it, what analyses or models I ran, and the conclusions I drew. I also include clear placeholders where you can add the Kaggle dataset link and the raw data source so the post will be ready for publication on GitHub Pages.
+In this post, I explain a Kaggle-based assignment I completed as part of the Data and AI coursework. The post walks through each step I followed: where I got the data, how I inspected and prepared it, what analyses or models I ran, and the conclusions I drew.
 
 ---
 
@@ -124,7 +124,7 @@ Finally, I saved the cleaned dataset to an output CSV so it can be used in later
 
 ---
 
-## summary of the steps
+## Summary of the steps
 
 I built a reproducible data-wrangling pipeline for the Netflix titles dataset: I inspected and profiled the raw data, standardized dates and duration fields, imputed missing categorical fields using pragmatic rules, split multi-value category fields, validated the dataset against simple business rules, and exported a cleaned CSV for analysis. The cleaned dataset supports exploration and visualization and is ready for downstream tasks.
 
