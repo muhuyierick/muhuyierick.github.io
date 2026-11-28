@@ -19,12 +19,12 @@ order: 5
 
 ## Professional Summary
 
-A detail-oriented Statistician and Researcher with 2+ years of experience leveraging Stata, R, SPSS, and Python to derive actionable insights from complex datasets. Proven ability to manage the full data lifecycle—from collection and cleaning to advanced inferential analysis and visualization—directly supporting evidence-based decision-making in public health and development research. Eager to apply and expand my skills in statistical modeling, artificial intelligence, and machine learning to solve complex problems and contribute to evidence-based decision-making with a data-driven team while progressing on my journey to become a proficient Data Scientist.
+A detail-oriented Statistician and Researcher with 3+ years of experience leveraging Stata, R, SPSS, and Python to derive actionable insights from complex datasets. Proven ability to manage the full data lifecycle—from collection and cleaning to advanced inferential analysis and visualization—directly supporting evidence-based decision-making in public health and development research. Eager to apply and expand my skills in statistical modeling, artificial intelligence, and machine learning to solve complex problems and contribute to evidence-based decision-making with a data-driven team while progressing on my journey to become a proficient Data Scientist.
 
 ## Work Experience
 
 ### Research Analyst Officer III | African Population and Health Research Centre (APHRC)
-*November 2024 – March 2025 | Remote/Nairobi, Kenya*
+*November 2024 – December 2025 | Remote/Nairobi, Kenya*
 
 - Executed advanced statistical analysis (multivariate regression, logistic modelling) on complex datasets using Stata to evaluate program impact and identify public health trends
 - Authored a comprehensive research report from data interpretation to visualization, with the manuscript currently under review for academic publication
@@ -63,12 +63,9 @@ Problem-Solving & Analytical Thinking • Attention to Detail and Accuracy • T
 
 ## Education
 
-Bachelor of Science in Statistics | Taita Taveta University  
+Bachelor of Science in Statistics | Taita Taveta University (TTU) 
 *September 2019 – March 2023*  
 Second Class Honours (Upper Division)
-
-Professional Course in Data and Artificial Intelligence | Cyber Shujaa  
-*September 2025 – December 2025*
 
 ## Certifications & Training
 
@@ -79,6 +76,7 @@ Professional Course in Data and Artificial Intelligence | Cyber Shujaa
 - Data Documentation Training - APHRC (June 2024)
 - Grants Proposal Writing Training - APHRC (April 2025)
 - Evidence Synthesis & AI in Research - APHRC (July 2023)
+- Data and Artificial Intelligence – Cyber Shujaa (September – December 2025)
 
 ## References
 
